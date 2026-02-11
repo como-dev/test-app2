@@ -1,0 +1,17 @@
+[package]
+name = "myapp-server"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+como-core = { path = "../como-core" }
+como-admin = { path = "../como-admin/backend" }
+
+tokio = { version = "1", features = ["full"] }
+axum = "0.8"
+tower-http = { version = "0.6", features = ["trace", "compression-gzip"] }
+
+serde = { version = "1", features = ["derive"] }
+dotenvy = "0.15"
+tracing = "0.1"
+reqwest = { version = "0.12", features = ["json"] }

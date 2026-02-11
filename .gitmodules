@@ -1,0 +1,12 @@
+[submodule "como-core"]
+	path = como-core
+	url = https://github.com/como-platform/como-core.git
+[submodule "como-admin"]
+	path = como-admin
+	url = https://github.com/como-platform/como-admin.git
+[submodule "como-fail2ban"]
+	path = como-fail2ban
+	url = https://github.com/como-platform/como-fail2ban.git
+[submodule "como-nginx"]
+	path = como-nginx
+	url = https://github.com/como-platform/como-nginx.git
